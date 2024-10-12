@@ -1,0 +1,97 @@
+# Api calls
+
+## Failed calls
+
+### Missing qeury parameter
+
+```json
+{"success":false,"debug":"missing field: {fieldname}"}
+```
+
+## Login
+
+Logs in the user and retruns user data
+
+### Query parameters
+
+```json
+{"requestType":"login","username":"<string>","password":"<string>"}
+```
+
+### Response success
+
+```json
+{"success":true,"token":"<string> JWT","username":"<string>","isAdmin":"<bool>","fullName":"<string>","email":"<email>","class":"<string>"}
+```
+
+### Response failed
+
+```json
+{"success":false,"debug":"<string> msg"}
+```
+
+## Register
+
+Registers a new user
+
+### Query parameters
+
+```json
+{"requestType":"register","username":"<string>","password":"<string>"}
+```
+
+### Response success
+
+```json
+{"success":true,"debug":"<string> msg"}
+```
+
+### Response failed
+
+```json
+{"success":false,"debug":"<string> msg"}
+```
+
+## Verify
+
+Verifies token validity
+
+### Query parameters
+
+```json
+{"requestType":"verify"}
+```
+
+### Response success
+
+```json
+{"success":true,"debug":"<string> msg"}
+```
+
+### Response failed
+
+```json
+{"success":false,"debug":"<string> msg"}
+```
+
+## Get orders
+
+Verifies token validity
+
+### Query parameters
+
+```json
+{"requestType":"getOrders","date":"<date>"}
+```
+
+### Response success
+
+```json
+{"success":true,"comming_soon":"<string> idk"}
+```
+
+### Response failed
+
+```json
+{"success":false,"debug":"<string> msg"}
+```
