@@ -8,3 +8,4 @@
 - delete container: docker rm <container_name>
 - delete image: docker rmi <image_name>
 - automatically clear docker of anything not currently in use: docker system prune
+- clear everthing: docker system prune --all --volumes --force
