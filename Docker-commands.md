@@ -1,3 +1,9 @@
+# Docker compose
+
+# Universal commands
+
+# Old commands
+
 <image_name> a <container_name> are only for identification meaning that it is very much up to you to name them, it simply does't matter.
 
 - build: docker build -t <image_name> .
