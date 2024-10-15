@@ -3,7 +3,7 @@ Docker compose enables quick deployment multi-container enviroments with one com
 ## Docker compose:
 ### Notes
 - Docker compose commands have to be executed in the root direcotory
-- For the database-releated functionality to work properly you need to manually create aa .env file with enviromental variables ie: [here]().
+- For the database-releated functionality to work properly you need to manually create aa .env file with enviromental variables ie: [here](https://gitlab.spseplzen.cz/studentske-projekty/projekty-2024-2025/mtp6/skolni-bufet-online-objednavky/-/wikis/.env).
 ### Commands
 - ```docker compose up``` - starts all docker containers interactivelly (in the current cli)
 - ```docker compose up -d``` - starts docker in backgroud (detached)
