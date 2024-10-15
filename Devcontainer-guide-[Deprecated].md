@@ -1,4 +1,4 @@
-# Working with devcontainers [Deprecated]
+# Working with devcontainers
 
 - You can run devcontainers both locally and on the cloud with github codespaces.
 
