@@ -1,5 +1,3 @@
-# Api calls
-
 ## Failed calls
 
 ### Missing qeury parameter
