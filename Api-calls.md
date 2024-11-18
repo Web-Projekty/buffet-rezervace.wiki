@@ -1,6 +1,6 @@
 ## Failed calls
 
-### Missing qeury parameter
+### Missing query parameter
 
 ```json
 {"success":false,"debug":"missing field: {fieldname}"}
