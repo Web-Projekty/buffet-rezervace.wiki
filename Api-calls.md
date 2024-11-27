@@ -19,13 +19,13 @@ Logs in the user and retruns user data
 ### Response success
 
 ```json
-{"status":"success","payload":{"token":"<token>","username":"<>","isAdmin":<bool>,"fullName":"Eduard Jonáš","email":"jonase@spseplzen.cz","class":"2.Y","msg":"Logged in successfully"}}
+{"status":"success","payload":{"token":"string","username":"string","isAdmin":"bool","fullName":"string","email":"string","class":"string","msg":"Logged in successfully"}}
 ```
 
 ### Response failed
 
 ```json
-{"success":false,"debug":"<string> msg"}
+{"status":"failed","payload":{"msg":"string"}}
 ```
 
 ## Register
@@ -35,19 +35,19 @@ Registers a new user
 ### Query parameters
 
 ```json
-{"requestType":"register","username":"<string>","password":"<string>"}
+{"requestType":"register","username":"string","password":"string"}
 ```
 
 ### Response success
 
 ```json
-{"success":true,"debug":"<string> msg"}
+{"status":"success","payload":{"msg":"Registered successfully"}}
 ```
 
 ### Response failed
 
 ```json
-{"success":false,"debug":"<string> msg"}
+{"status":"failed","payload":{"msg":"string"}}
 ```
 
 ## Verify
@@ -57,39 +57,39 @@ Verifies token validity
 ### Query parameters
 
 ```json
-{"requestType":"verify"}
+{"requestType":"verify","token":"string"}
 ```
 
 ### Response success
 
 ```json
-{"success":true,"debug":"<string> msg"}
+{"status":"success","payload":{"newToken":"string","msg":"Token verified succesfully"}}
 ```
 
 ### Response failed
 
 ```json
-{"success":false,"debug":"<string> msg"}
+{"status":"failed","payload":{"msg":"string"}}
 ```
 
-## Get orders
+## Get menu
 
-Verifies token validity
+Queries items for menu
 
 ### Query parameters
 
 ```json
-{"requestType":"getOrders","date":"<date>"}
+{"requestType":"getMenu","page":"number","itemsCount":"number"}
 ```
 
 ### Response success
 
 ```json
-{"success":true,"comming_soon":"<string> idk"}
+{"status":"success","payload":{"data":[{"id":"number","name":"string","price":"number","description":"string","image":"url","allergens":[{"id":"number","name":"string","description":"string"}]}],"itemsCount":"number"}}
 ```
 
 ### Response failed
 
 ```json
-{"success":false,"debug":"<string> msg"}
+{"status":"failed","payload":{"msg":"string"}}
 ```
