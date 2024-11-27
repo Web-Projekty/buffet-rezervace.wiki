@@ -93,3 +93,69 @@ Queries items for menu
 ```json
 {"status":"failed","payload":{"msg":"string"}}
 ```
+
+## Is admin
+
+Returns the admin value based on the user token
+
+### Query parameters
+
+```json
+{"requestType":"isAdmin","token":"string"}
+```
+
+### Response success
+
+```json
+{"status":"success","payload":{"isAdmin":"bool"}}
+```
+
+### Response failed
+
+```json
+{"status":"failed","payload":{"msg":"string"}}
+```
+
+## Is admin
+
+Returns the admin value based on the user token
+
+### Query parameters
+
+```json
+{"requestType":"isAdmin","token":"string"}
+```
+
+### Response success
+
+```json
+{"status":"success","payload":{"isAdmin":"bool"}}
+```
+
+### Response failed
+
+```json
+{"status":"failed","payload":{"msg":"string"}}
+```
+
+## Get Orders
+
+Returns user orders based on user token (admin accounts get all orders)
+
+### Query parameters
+
+```json
+{"requestType":"getOrders","token":"string"}
+```
+
+### Response success
+
+```json
+{"status":"success","payload":{"orders":[{"id":"number","userId":"number","status":"enum('pending', 'pickedup', 'notpickedup')","date":"date(YYYY-MM-DD HH:MM:SS)","pickupDate":"date(YYYY-MM-DD HH:MM:SS)","items":"json array in string([number,number])"}]}}
+```
+
+### Response failed
+
+```json
+{"status":"failed","payload":{"msg":"string"}}
+```
