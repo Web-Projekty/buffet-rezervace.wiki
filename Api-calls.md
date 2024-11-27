@@ -13,7 +13,7 @@ Logs in the user and retruns user data
 ### Query parameters
 
 ```json
-{"requestType":"login","username":"<string>","password":"<string>"}
+{"requestType":"login","username":"string","password":"string"}
 ```
 
 ### Response success
