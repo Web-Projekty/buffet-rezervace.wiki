@@ -19,7 +19,7 @@ Logs in the user and retruns user data
 ### Response success
 
 ```json
-{"success":true,"token":"<string> JWT","username":"<string>","isAdmin":"<bool>","fullName":"<string>","email":"<email>","class":"<string>"}
+{"status":"success","payload":{"token":"<token>","username":"<>","isAdmin":<bool>,"fullName":"Eduard Jonáš","email":"jonase@spseplzen.cz","class":"2.Y","msg":"Logged in successfully"}}
 ```
 
 ### Response failed
