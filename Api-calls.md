@@ -3,7 +3,7 @@
 ### Missing query parameter
 
 ```json
-{"success":false,"debug":"missing field: {fieldname}"}
+{"status":"failed","payload":{"msg":"Some or all of the request keys have been left undefined"}}
 ```
 
 ## Login
