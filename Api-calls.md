@@ -129,7 +129,7 @@ Returns user orders based on user token (admin accounts get all orders)
 ### Response success
 
 ```json
-{"status":"success","payload":{"orders":[{"id":"number","userId":"number","status":"enum('pending', 'pickedup', 'notpickedup')","date":"date(YYYY-MM-DD HH:MM:SS)","pickupDate":"date(YYYY-MM-DD HH:MM:SS)","items":"json array in string([number,number])"}]}}
+{"status":"success","payload":{"msg":"Subscribed successfully"}}
 ```
 
 ### Response failed
