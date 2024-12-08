@@ -1,4 +1,4 @@
-# KDS (ws://<host>/kds)
+# KDS (ws://\<host>/kds)
 
 ## Subscribe
 
