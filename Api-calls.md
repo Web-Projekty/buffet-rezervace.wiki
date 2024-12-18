@@ -143,7 +143,7 @@ Returns user orders based on user token (admin accounts get all orders)
 ### Query parameters
 
 ```json
-{"requestType":"generateTimeslots","token":"string"}
+{"requestType":"generateTimeslots","token":"string","startTime":"hh:mm","endTime":"hh:mm","limit":"number","interval":"number"}}
 ```
 
 ### Response success
