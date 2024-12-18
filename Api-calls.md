@@ -138,7 +138,7 @@ Returns user orders based on user token (admin accounts get all orders)
 {"status":"failed","payload":{"msg":"string"}}
 ```
 
-## Get Orders
+## Generate Timeslots
 
 ### Query parameters
 
