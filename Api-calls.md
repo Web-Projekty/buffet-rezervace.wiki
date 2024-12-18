@@ -137,3 +137,23 @@ Returns user orders based on user token (admin accounts get all orders)
 ```json
 {"status":"failed","payload":{"msg":"string"}}
 ```
+
+## Get Orders
+
+### Query parameters
+
+```json
+{"requestType":"generateTimeslots","token":"string"}
+```
+
+### Response success
+
+```json
+{"status":"success","payload":{"TBD"}}
+```
+
+### Response failed
+
+```json
+{"status":"failed","payload":{"msg":"string"}}
+```
