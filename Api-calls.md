@@ -157,3 +157,44 @@ Returns user orders based on user token (admin accounts get all orders)
 ```json
 {"status":"failed","payload":{"msg":"string"}}
 ```
+
+
+## Generate Temporary table
+
+### Query parameters
+
+```json
+{"requestType":"generateTemp","token":"string"}}
+```
+
+### Response success
+
+```json
+{"status":"success","payload":{"msg":"string"}}
+```
+
+### Response failed
+
+```json
+{"status":"failed","payload":{"msg":"string"}}
+```
+
+## Get order time table
+
+### Query parameters
+
+```json
+{"requestType":"getOrderTimeTable","token":"string"}}
+```
+
+### Response success
+
+```json
+{"status":"success","payload":{"msg":"string"}}
+```
+
+### Response failed
+
+```json
+{"status":"failed","payload":{"msg":"string"}}
+```
