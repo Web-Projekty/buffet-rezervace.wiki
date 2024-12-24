@@ -149,7 +149,7 @@ Returns user orders based on user token (admin accounts get all orders)
 ### Response success
 
 ```json
-{"status":"success","payload":{"TBD"}}
+{"status":"failed","payload":{"msg":"string"}}
 ```
 
 ### Response failed
