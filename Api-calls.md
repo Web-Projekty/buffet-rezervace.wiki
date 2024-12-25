@@ -79,7 +79,7 @@ Queries items for menu
 ### Query parameters
 
 ```json
-{"requestType":"getMenu","page":"number","itemsCount":"number"}
+{"requestType":"getMenu","page - optional":"number","itemsCount - optional":"number"}
 ```
 
 ### Response success
@@ -124,6 +124,7 @@ Returns user orders based on user token (admin accounts get all orders)
 
 ```json
 {"requestType":"getOrders","token":"string"}
+
 ```
 
 ### Response success
