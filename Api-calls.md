@@ -220,3 +220,23 @@ Returns user orders based on user token (admin accounts get all orders)
 ```json
 {"status":"failed","payload":{"msg":"string"}}
 ```
+
+## Update order
+
+### Query parameters
+
+```json
+{"requestType":"createOrder","token":"string", "orderId":"number", "items - optional": ["itemId array"], "startTime - optional":"hh:mm", "endTime - optional":"hh:mm", "pickUpDate - optional":"yyyy-mm-dd", "paymentMethod - optional":"enum('credits', 'cash', 'thePay')"}}
+```
+
+### Response success
+
+```json
+{"status":"success","payload":{"msg":"string"}}
+```
+
+### Response failed
+
+```json
+{"status":"failed","payload":{"msg":"string"}}
+```
