@@ -12,7 +12,7 @@
 
 ```json
 {"status":"success","payload":{"msg":"string"}}
-{"status":"success","payload":{"itemsCount":number","data":[{"userId":"number","status":"enum('sent','preparing','waiting','done','storno','cancelled')","pickupDate":"2025-01-01T00:00:00.000000Z","items":"["itemId array"]","startTime":"hh:mm:ss","endTime":"09:05:00","pickUpId":"005","paymentMethod":"thePay"}]}}
+{"status":"success","payload":{"itemsCount":"number","data":[{"userId":"number","status":"enum('sent','preparing','waiting','done','storno','cancelled')","pickupDate":"2025-01-01T00:00:00.000000Z","items":"["itemId array"]","startTime":"hh:mm:ss","endTime":"09:05:00","pickUpId":"005","paymentMethod":"thePay"}]}}
 ```
 
 ### Response failed
