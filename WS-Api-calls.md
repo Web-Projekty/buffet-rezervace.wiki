@@ -1,4 +1,4 @@
-## When calling a method not on this list through WS it will be redirected at the mail REST api i.e: [api docs](https://gitlab.spseplzen.cz/studentske-projekty/projekty-2024-2025/mtp6/skolni-bufet-online-objednavky/-/wikis/Api-calls)
+When calling a method not on this list through WS it will be redirected at the mail REST api i.e: [api docs](https://gitlab.spseplzen.cz/studentske-projekty/projekty-2024-2025/mtp6/skolni-bufet-online-objednavky/-/wikis/Api-calls)
 
 ## Subscribe
 
