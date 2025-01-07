@@ -35,7 +35,7 @@ Registers a new user
 ### Query parameters
 
 ```json
-{"requestType":"register","username":"string","password":"string"}
+{"requestType":"register","username":"string","password":"string","tel":"string","fullName":"string","email":"string"}
 ```
 
 ### Response success
