@@ -171,7 +171,7 @@ Returns user orders based on user token (admin accounts get all orders)
 ### Response success
 
 ```json
-{"status":"success","data":[{{"id":number,"startTime":"hh:mm:ss","endTime":"hh:mm:ss","orderLimit":"number","orderCount":"number","date":"2025-01-08"}}]}
+{"status":"success","data":[{{"id":"number","startTime":"hh:mm:ss","endTime":"hh:mm:ss","orderLimit":"number","orderCount":"number","date":"2025-01-08"}}]}
 ```
 
 ### Response failed
@@ -192,7 +192,7 @@ Returns user orders based on user token (admin accounts get all orders)
 
 ```json
 {"status":"success","payload":{"msg":"string"}}
-{"status":"success","payload":{"data":{"yyy-mm-dd":{"hh:mm":[{"id":number,"start":"hh:mm:ss","end":"hh:mm:ss","available":"bool"}]}}}}
+{"status":"success","payload":{"data":{"yyy-mm-dd":{"hh:mm":[{"id":"number","start":"hh:mm:ss","end":"hh:mm:ss","available":"bool"}]}}}}
 ```
 
 ### Response failed
