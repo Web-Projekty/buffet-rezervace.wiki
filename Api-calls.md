@@ -192,6 +192,7 @@ Returns user orders based on user token (admin accounts get all orders)
 
 ```json
 {"status":"success","payload":{"msg":"string"}}
+{"status":"success","payload":{"data":{"yyy-mm-dd":{"hh:mm":[{"id":number,"start":"hh:mm:ss","end":"hh:mm:ss","available":"bool"}]}}}}
 ```
 
 ### Response failed
