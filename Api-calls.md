@@ -130,7 +130,7 @@ Returns user orders based on user token (admin accounts get all orders)
 ### Response success
 
 ```json
-{"status":"success","payload":{"orders":[{"id":"number","userId":"number","status":"enum('pending', 'pickedup', 'notpickedup')","date":"date(YYYY-MM-DD HH:MM:SS)","pickupDate":"date(YYYY-MM-DD HH:MM:SS)","items":"json array in string([number,number])"}]}}
+{"status":"success","payload":{"orders":[{"id":"number","userId":"number","status":"enum('pending', 'pickedup', 'notpickedup')","date":"date(YYYY-MM-DD HH:MM:SS)","pickupDate":"date(YYYY-MM-DD)","items":"json array in string([number,number])","startTime":"hh:mm","endTime":"hh:mm","pickUpId":"number","paymentMethod":"enum(wip)}]}}
 ```
 
 ### Response failed
