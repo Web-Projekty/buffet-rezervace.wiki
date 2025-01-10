@@ -171,7 +171,7 @@ Returns user orders based on user token (admin accounts get all orders)
 ### Response success
 
 ```json
-{"status":"success","data":[{{"id":"number","startTime":"hh:mm:ss","endTime":"hh:mm:ss","orderLimit":"number","orderCount":"number","date":"2025-01-08"}}]}
+{"status":"success","msg":"string"}
 ```
 
 ### Response failed
