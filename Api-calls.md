@@ -227,7 +227,7 @@ Returns user orders based on user token (admin accounts get all orders)
 ### Query parameters
 
 ```json
-{"requestType":"createOrder","token":"string", "orderId":"number", "items - optional": ["itemId array"], "startTime - optional":"hh:mm", "endTime - optional":"hh:mm", "pickUpDate - optional":"yyyy-mm-dd", "paymentMethod - optional":"enum('credits', 'cash', 'thePay')"}}
+{"requestType":"updateOrder","token":"string", "orderId":"number", "items - optional": ["itemId array"], "startTime - optional":"hh:mm", "endTime - optional":"hh:mm", "pickUpDate - optional":"yyyy-mm-dd", "paymentMethod - optional":"enum('credits', 'cash', 'thePay')"}}
 ```
 
 ### Response success
