@@ -241,3 +241,43 @@ Returns user orders based on user token (admin accounts get all orders)
 ```json
 {"status":"failed","payload":{"msg":"string"}}
 ```
+
+## Update user
+
+### Query parameters
+
+```json
+{"requestType":"updateUser","token":"string", "tel - optional":"string", "fullName - optional":"string", "email - optional":"string"}
+```
+
+### Response success
+
+```json
+{"status":"success","payload":{"msg":"string"}}
+```
+
+### Response failed
+
+```json
+{"status":"failed","payload":{"msg":"string"}}
+```
+
+## Update password
+
+### Query parameters
+
+```json
+{"requestType":"updatePassword","token":"string","password":"string","newPassword":"string"}
+```
+
+### Response success
+
+```json
+{"status":"success","payload":{"msg":"string"}}
+```
+
+### Response failed
+
+```json
+{"status":"failed","payload":{"msg":"string"}}
+```
