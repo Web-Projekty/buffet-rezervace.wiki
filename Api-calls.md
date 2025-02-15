@@ -123,7 +123,7 @@ Returns user orders based on user token (admin accounts get all orders)
 ### Query parameters
 
 ```json
-{"requestType":"getOrders","token":"string"}
+{"requestType":"getOrders","token":"string","idKDS - optional tag with KDS filter":"bool"}
 
 ```
 
