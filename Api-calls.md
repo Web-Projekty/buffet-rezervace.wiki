@@ -281,3 +281,41 @@ Returns user orders based on user token (admin accounts get all orders)
 ```json
 {"status":"failed","payload":{"msg":"string"}}
 ```
+## Update item
+
+### Query parameters
+
+```json
+{"requestType":"updateItem","token":"string","itemId":"number","item param - optional":"value"}
+```
+
+### Response success
+
+```json
+{"status":"success","payload":{"msg":"string"}}
+```
+
+### Response failed
+
+```json
+{"status":"failed","payload":{"msg":"string"}}
+```
+## Create item
+
+### Query parameters
+
+```json
+{"requestType":"updateItem","token":"string","all item parameters - mandatory":"value"}
+```
+
+### Response success
+
+```json
+{"status":"success","payload":{"msg":"string"}}
+```
+
+### Response failed
+
+```json
+{"status":"failed","payload":{"msg":"string"}}
+```
