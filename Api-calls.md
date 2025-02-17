@@ -1,9 +1,11 @@
-## Failed calls
+# Api calls
 
-### Missing query parameter
+## Failed call
+
+## General failed call
 
 ```json
-{"status":"failed","payload":{"msg":"Some or all of the request keys have been left undefined"}}
+{"status":"failed","payload":{"msg":"Error msg"}}
 ```
 
 ## Login
@@ -22,12 +24,6 @@ Logs in the user and retruns user data
 {"status":"success","payload":{"token":"string","username":"string","isAdmin":"bool","fullName":"string","email":"string","class":"string","msg":"Logged in successfully"}}
 ```
 
-### Response failed
-
-```json
-{"status":"failed","payload":{"msg":"string"}}
-```
-
 ## Register
 
 Registers a new user
@@ -42,12 +38,6 @@ Registers a new user
 
 ```json
 {"status":"success","payload":{"msg":"Registered successfully"}}
-```
-
-### Response failed
-
-```json
-{"status":"failed","payload":{"msg":"string"}}
 ```
 
 ## Verify
@@ -66,12 +56,6 @@ Verifies token validity
 {"status":"success","payload":{"newToken":"string","msg":"Token verified succesfully"}}
 ```
 
-### Response failed
-
-```json
-{"status":"failed","payload":{"msg":"string"}}
-```
-
 ## Get menu
 
 Queries items for menu
@@ -86,12 +70,6 @@ Queries items for menu
 
 ```json
 {"status":"success","payload":{"data":[{"id":"number","name":"string","price":"number","description":"string","image":"url","allergens":[{"id":"number","name":"string","description":"string"}]}],"itemsCount":"number"}}
-```
-
-### Response failed
-
-```json
-{"status":"failed","payload":{"msg":"string"}}
 ```
 
 ## Is admin
@@ -110,12 +88,6 @@ Returns the admin value based on the user token
 {"status":"success","payload":{"isAdmin":"bool"}}
 ```
 
-### Response failed
-
-```json
-{"status":"failed","payload":{"msg":"string"}}
-```
-
 ## Get Orders
 
 Returns user orders based on user token (admin accounts get all orders)
@@ -130,13 +102,7 @@ Returns user orders based on user token (admin accounts get all orders)
 ### Response success
 
 ```json
-{"status":"success","payload":{"orders":[{"id":"number","userId":"number","status":"enum('pending', 'pickedup', 'notpickedup')","date":"date(YYYY-MM-DD HH:MM:SS)","pickupDate":"date(YYYY-MM-DD)","items":"json array in string([number,number])","startTime":"hh:mm","endTime":"hh:mm","pickUpId":"number","paymentMethod":"enum(wip)}]}}
-```
-
-### Response failed
-
-```json
-{"status":"failed","payload":{"msg":"string"}}
+{"status":"success","payload":{"orders":[{"id":"number","userId":"number","status":"enum('pending', 'pickedup', 'notpickedup')","date":"date(YYYY-MM-DD HH:MM:SS)","pickupDate":"date(YYYY-MM-DD)","items":"json array in string([number,number])","startTime":"hh:mm","endTime":"hh:mm","pickUpId":"number","paymentMethod":"enum(wip)"}]}}
 ```
 
 ## Generate Timeslots
@@ -153,13 +119,6 @@ Returns user orders based on user token (admin accounts get all orders)
 {"status":"failed","payload":{"msg":"string"}}
 ```
 
-### Response failed
-
-```json
-{"status":"failed","payload":{"msg":"string"}}
-```
-
-
 ## Generate Temporary table
 
 ### Query parameters
@@ -172,12 +131,6 @@ Returns user orders based on user token (admin accounts get all orders)
 
 ```json
 {"status":"success","msg":"string"}
-```
-
-### Response failed
-
-```json
-{"status":"failed","payload":{"msg":"string"}}
 ```
 
 ## Get order time table
@@ -195,13 +148,6 @@ Returns user orders based on user token (admin accounts get all orders)
 {"status":"success","payload":{"data":{"yyy-mm-dd":{"hh:mm":[{"id":"number","start":"hh:mm:ss","end":"hh:mm:ss","available":"bool"}]}}}}
 ```
 
-### Response failed
-
-```json
-{"status":"failed","payload":{"msg":"string"}}
-```
-
-
 ## Create order
 
 ### Query parameters
@@ -214,12 +160,6 @@ Returns user orders based on user token (admin accounts get all orders)
 
 ```json
 {"status":"success","payload":{"msg":"string"}}
-```
-
-### Response failed
-
-```json
-{"status":"failed","payload":{"msg":"string"}}
 ```
 
 ## Update order
@@ -236,12 +176,6 @@ Returns user orders based on user token (admin accounts get all orders)
 {"status":"success","payload":{"msg":"string"}}
 ```
 
-### Response failed
-
-```json
-{"status":"failed","payload":{"msg":"string"}}
-```
-
 ## Update user
 
 ### Query parameters
@@ -254,12 +188,6 @@ Returns user orders based on user token (admin accounts get all orders)
 
 ```json
 {"status":"success","payload":{"msg":"string"}}
-```
-
-### Response failed
-
-```json
-{"status":"failed","payload":{"msg":"string"}}
 ```
 
 ## Update password
@@ -276,11 +204,6 @@ Returns user orders based on user token (admin accounts get all orders)
 {"status":"success","payload":{"msg":"string"}}
 ```
 
-### Response failed
-
-```json
-{"status":"failed","payload":{"msg":"string"}}
-```
 ## Update item
 
 ### Query parameters
@@ -295,11 +218,6 @@ Returns user orders based on user token (admin accounts get all orders)
 {"status":"success","payload":{"msg":"string"}}
 ```
 
-### Response failed
-
-```json
-{"status":"failed","payload":{"msg":"string"}}
-```
 ## Create item
 
 ### Query parameters
@@ -312,10 +230,4 @@ Returns user orders based on user token (admin accounts get all orders)
 
 ```json
 {"status":"success","payload":{"msg":"string"}}
-```
-
-### Response failed
-
-```json
-{"status":"failed","payload":{"msg":"string"}}
 ```
