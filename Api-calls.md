@@ -231,3 +231,17 @@ Returns user orders based on user token (admin accounts get all orders)
 ```json
 {"status":"success","payload":{"msg":"string"}}
 ```
+
+## Create Variant
+
+### Query parameters
+
+```json
+{"requestType":"createVariant","token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzM4NCJ9.eyJpc3MiOiJsb2NhbGhvc3Q6ODA4MCIsImlhdCI6MTczOTgwMjM1NywiZXhwIjoxNzM5ODA1OTU3LCJzdWIiOjcsIm5hbWUiOiJhZG1pbiIsImFkbWluIjp0cnVlfQ.jU5pU210OrzWt0hP4XNFQmoOzOZx1b9v5lJcFVwi5EyEMTsA_DDIY1R0WtZ1GegE","name":"ketchup","itemId":2,"addedPrice":500,"isExclusive":1} 
+```
+
+### Response success
+
+```json
+{"status":"success","payload":{"msg":"string"}}
+```
