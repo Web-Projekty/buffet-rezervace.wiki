@@ -69,7 +69,7 @@ Queries items for menu
 ### Response success
 
 ```json
-{"status":"success","payload":{"data":[{"id":"number","name":"string","price":"number","description":"string","image":"url","allergens":[{"id":"number","name":"string","description":"string"}]}],"itemsCount":"number"}}
+{"status":"success","payload":{"data":[{"id":"number","name":"string","price":"number","description":"string","image":"url","allergens":[{"id":"number","name":"string","description":"string"}],"variants":[{"id":"number","name":"string","addedPrice":"number","isExclusive":"bool"}]}],"itemsCount":"number"}}
 ```
 
 ## Is admin
@@ -153,7 +153,7 @@ Returns user orders based on user token (admin accounts get all orders)
 ### Query parameters
 
 ```json
-{"requestType":"createOrder","token":"string", "items": ["itemId array"], "startTime":"hh:mm", "endTime":"hh:mm", "pickUpDate":"yyyy-mm-dd", "paymentMethod":"enum('credits', 'cash', 'thePay')","useCredits: "bool"}}
+{"requestType":"createOrder","token":"string", "items": ["itemId array"], "startTime":"hh:mm", "endTime":"hh:mm", "pickUpDate":"yyyy-mm-dd", "paymentMethod":"enum('credits', 'cash', 'thePay')","useCredits":"bool"}
 ```
 
 ### Response success
@@ -237,11 +237,21 @@ Returns user orders based on user token (admin accounts get all orders)
 ### Query parameters
 
 ```json
-{"requestType":"createVariant","token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzM4NCJ9.eyJpc3MiOiJsb2NhbGhvc3Q6ODA4MCIsImlhdCI6MTczOTgwMjM1NywiZXhwIjoxNzM5ODA1OTU3LCJzdWIiOjcsIm5hbWUiOiJhZG1pbiIsImFkbWluIjp0cnVlfQ.jU5pU210OrzWt0hP4XNFQmoOzOZx1b9v5lJcFVwi5EyEMTsA_DDIY1R0WtZ1GegE","name":"ketchup","itemId":2,"addedPrice":500,"isExclusive":1} 
-```
+{"requestType":"createVariant","token":"string","name":"string","itemId":"number","addedPrice":"number","isExclusive":"boolean"}
 
 ### Response success
 
 ```json
 {"status":"success","payload":{"msg":"string"}}
 ```
+
+## Update Variant
+
+### Query parameters
+
+```json
+{"requestType":"updateVariant","token":"string","name":"string","itemId":"number","addedPrice":"number","isExclusive":"boolean","variantId":"number"} 
+```
+
+helpfull ai command:
+change set values for string representations of date types for example: "itemId":2 -> "itemId":"number"
