@@ -253,5 +253,28 @@ Returns user orders based on user token (admin accounts get all orders)
 {"requestType":"updateVariant","token":"string","name":"string","itemId":"number","addedPrice":"number","isExclusive":"boolean","variantId":"number"} 
 ```
 
+## Remove Variant
+
+### Query parameters
+
+```json
+{"requestType":"removeVariant","token":"string","variantId":"number"}
+```
+
+## Create category
+
+### Query parameters
+
+```json
+{"requestType":"createCategory","token":"string","name":"string","description":"string"}
+
+## Update category
+
+### Query parameters
+
+```json
+{"requestType":"updateCategory","token":"string","categoryId":"number","name-optional":"string","description-optional":"string"}
+
+
 helpfull ai command:
 change set values for string representations of date types for example: "itemId":2 -> "itemId":"number"
