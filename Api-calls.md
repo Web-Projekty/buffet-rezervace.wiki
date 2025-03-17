@@ -238,11 +238,6 @@ Returns user orders based on user token (admin accounts get all orders)
 
 ```json
 {"requestType":"createVariant","token":"string","name":"string","itemId":"number","addedPrice":"number","isExclusive":"boolean"}
-
-### Response success
-
-```json
-{"status":"success","payload":{"msg":"string"}}
 ```
 
 ## Update Variant
