@@ -267,6 +267,7 @@ Returns user orders based on user token (admin accounts get all orders)
 
 ```json
 {"requestType":"createCategory","token":"string","name":"string","description":"string"}
+```
 
 ## Update category
 
@@ -274,7 +275,7 @@ Returns user orders based on user token (admin accounts get all orders)
 
 ```json
 {"requestType":"updateCategory","token":"string","categoryId":"number","name-optional":"string","description-optional":"string"}
-
+```
 
 helpfull ai command:
 change set values for string representations of date types for example: "itemId":2 -> "itemId":"number"
